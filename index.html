@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Abu Bakar | Robotics & AI Portfolio</title>
+  <meta name="description" content="Portfolio of Muhammad Abu Bakar, BS Robotics & Artificial Intelligence student." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header id="nav">
+    <div id="navBox">
+      <a href="#home" id="logo">MAB<span>.</span></a>
+      <button id="menuBtn" aria-label="Open menu">&#9776;</button>
+      <nav id="navLinks" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home">
+    <div id="heroBox">
+      <div id="heroText">
+        <p id="tag">Hello, I'm</p>
+        <h1>Muhammad Abu Bakar</h1>
+        <h2 id="typing">Robotics & AI Student</h2>
+        <p id="lead">I build small robots and electronics projects that sense, think and move — from maze-solving cars to motor speed controllers.</p>
+        <div id="heroButtons">
+          <a href="#projects" id="projectsBtn">View Projects</a>
+          <a href="#contact" id="contactBtn">Contact Me</a>
+        </div>
+      </div>
+      <div id="heroCard">
+        <div id="avatar">MA</div>
+        <ul>
+          <li><span>Degree</span> BS Robotics & AI</li>
+          <li><span>CGPA</span> 3.4 / 4.00</li>
+          <li><span>Focus</span> Embedded & Robotics</li>
+          <li><span>Status</span> Open to internships</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div id="aboutBox">
+      <h3 id="aboutTitle">About Me</h3>
+      <p id="aboutText">
+        I'm a BS Robotics and Artificial Intelligence (BSRAI) student with a CGPA of 3.4/4.00.
+        I enjoy turning ideas into working hardware — designing parts in CAD, laying out circuits in KiCad,
+        and writing C++ code that brings them to life. I like solving practical problems, learning by building,
+        and working in teams on real-world engineering projects.
+      </p>
+      <div id="stats">
+        <div id="projectCount"><strong>3+</strong><span>Hardware Projects</span></div>
+        <div id="cgpaStat"><strong>3.4</strong><span>CGPA</span></div>
+        <div id="skillsCount"><strong>4</strong><span>Core Skills</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div id="skillsBox">
+      <h3 id="skillsTitle">Skills</h3>
+      <div id="skillsList">
+        <div id="cppSkill">
+          <div id="cppHead"><span>C++</span><span>85%</span></div>
+          <div id="cppBar"><div></div></div>
+        </div>
+        <div id="oopSkill">
+          <div id="oopHead"><span>Object-Oriented Programming (OOP)</span><span>80%</span></div>
+          <div id="oopBar"><div></div></div>
+        </div>
+        <div id="cadSkill">
+          <div id="cadHead"><span>CAD Design</span><span>75%</span></div>
+          <div id="cadBar"><div></div></div>
+        </div>
+        <div id="kicadSkill">
+          <div id="kicadHead"><span>KiCad (PCB Design)</span><span>75%</span></div>
+          <div id="kicadBar"><div></div></div>
+        </div>
+      </div>
+      <div id="chips">
+        <span>Arduino</span><span>Sensors</span><span>Motor Drivers</span><span>PWM Control</span>
+        <span>Circuit Design</span><span>Problem Solving</span><span>Teamwork</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div id="projectsBox">
+      <h3 id="projectsTitle">Projects</h3>
+      <div id="cards">
+        <article id="mazeCard">
+          <div id="mazeIcon">🚗</div>
+          <h4>RC Car Maze Solver</h4>
+          <p>An autonomous RC car that uses sensors to detect walls and finds its way out of a maze using a path-following algorithm written in C++.</p>
+          <div id="mazeTags"><span>C++</span><span>Arduino</span><span>Sensors</span><span>Algorithms</span></div>
+        </article>
+        <article id="rainCard">
+          <div id="rainIcon">🌧️</div>
+          <h4>Rain Detector Alarm</h4>
+          <p>A rain-sensing circuit that triggers a buzzer alarm the moment water is detected — useful for protecting clothes, windows or equipment.</p>
+          <div id="rainTags"><span>Rain Sensor</span><span>Buzzer</span><span>Circuit Design</span></div>
+        </article>
+        <article id="motorCard">
+          <div id="motorIcon">⚙️</div>
+          <h4>DC Motor Speed Controller</h4>
+          <p>A controller that adjusts DC motor speed smoothly using PWM, with the circuit laid out in KiCad for a clean, reliable build.</p>
+          <div id="motorTags"><span>PWM</span><span>KiCad</span><span>Motor Driver</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <div id="educationBox">
+      <h3 id="educationTitle">Education</h3>
+      <div id="timeline">
+        <div id="bsraiItem">
+          <h4>BS Robotics & Artificial Intelligence (BSRAI)</h4>
+          <p id="universityMeta">The University of Lahore · 2025 – Present</p>
+          <p>CGPA: <strong>3.4 / 4.00</strong> — Coursework in programming, OOP, electronics, control systems and robotics.</p>
+        </div>
+        <div id="collegeItem">
+          <h4>Intermediate (FSc Pre-Engineering)</h4>
+          <p id="collegeMeta">PGC College · 2023 – 2025</p>
+          <p>Mathematics, Physics and Computer Science.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div id="contactBox">
+      <h3 id="contactTitle">Get In Touch</h3>
+      <p>Open to internships, projects and collaborations. Feel free to reach out!</p>
+      <div id="contactLinks">
+        <a href="mailto:youremail@example.com" id="emailBtn">Email Me</a>
+        <a href="https://github.com/mrabbakar04-ux" id="githubBtn" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/muhammad-abu-bakar-20a9ba412" id="linkedinBtn" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer">
+    <p>© <span id="year"></span> Muhammad Abu Bakar. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
